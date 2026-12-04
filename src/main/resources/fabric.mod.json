@@ -1,0 +1,37 @@
+{
+	"schemaVersion": 1,
+	"id": "qvamp",
+	"version": "${version}",
+	"name": "QVamp",
+	"description": "Vampirism mod inspired by The Vampire Diaries and ideas in my head",
+	"authors": [
+		"Ormanu"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "MIT",
+	"icon": "assets/qvamp/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"ormanu.qvamp.QVamp"
+		],
+		"client": [
+			"ormanu.qvamp.client.QVampClient"
+		],
+		"fabric-datagen": [
+			"ormanu.qvamp.QVampDataGenerator"
+		]
+	},
+	"mixins": [
+		"qvamp.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.3",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}

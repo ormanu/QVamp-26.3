@@ -1,0 +1,14 @@
+{
+	"required": true,
+	"package": "ormanu.qvamp.mixin",
+	"compatibilityLevel": "JAVA_25",
+	"mixins": [
+      "QVampMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	},
+	"overwrites": {
+		"requireAnnotations": true
+	}
+}
